@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>NeoMarket </title>
+    <script>window.tailwind={config:{darkMode:'class'}}</script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600,700&display=swap" rel="stylesheet">
+    <link href="/styles.css" rel="stylesheet">
+    <link href="/css/base.css" rel="stylesheet">
+    <link href="/css/components.css" rel="stylesheet">
+    <link href="/css/animations.css" rel="stylesheet">
+  </head>
+  <body class="bg-white text-neutral-900 antialiased transition-colors duration-300" data-page="home">
+    <header class="sticky top-0 z-50 backdrop-blur bg-white/70 dark:bg-neutral-900/70 border-b border-neutral-100 dark:border-neutral-800">
+      <div class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+        <a href="/index.html" class="flex items-center gap-2">
+          <div class="h-9 w-9 rounded-xl bg-gradient-to-br from-fuchsia-500 via-violet-500 to-indigo-500 shadow-lg"></div>
+          <span class="font-semibold tracking-tight text-lg" data-i18n="brand">NeoMarket</span>
+        </a>
+        <nav class="hidden md:flex items-center gap-6">
+          <a class="hover:text-violet-600 dark:hover:text-violet-400" href="/products.html" data-i18n="nav.catalog">Каталог</a>
+          <a class="hover:text-violet-600 dark:hover:text-violet-400" href="#trends" data-i18n="nav.trends">Тренды</a>
+          <a class="hover:text-violet-600 dark:hover:text-violet-400" href="#perks" data-i18n="nav.perks">Плюсы</a>
+          <a class="nav-link" href="/about.html" data-i18n="nav.about">О нас</a>
+          <a class="nav-link" href="/help.html" data-i18n="nav.help">Помощь</a>
+        </nav>
+        <div class="flex items-center gap-3">
+          <select id="langSelect" class="h-10 rounded-xl border border-neutral-200 dark:border-neutral-800 bg-transparent px-2">
+            <option value="ru">RU</option>
+            <option value="ky">KY</option>
+            <option value="en">EN</option>
+          </select>
+          <button id="themeToggle" class="h-10 w-10 grid place-items-center rounded-xl border border-neutral-200 dark:border-neutral-800 hover:bg-neutral-50 dark:hover:bg-neutral-800">
+            <span id="themeIcon">🌞</span>
+          </button>
+          <a href="/cart.html" class="relative h-10 w-10 grid place-items-center rounded-xl border border-neutral-200 dark:border-neutral-800 hover:bg-neutral-50 dark:hover:bg-neutral-800">
+            🛒
+            <span id="cartCount" class="absolute -top-2 -right-2 text-xs bg-violet-600 text-white h-5 min-w-[20px] px-1 grid place-items-center rounded-full">0</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="relative overflow-hidden">
+        <div class="orb"></div>
+        <div class="blob b1"></div>
+        <div class="blob b2"></div>
+        <div class="blob b3"></div>
+        <div class="max-w-7xl mx-auto px-4 py-20 grid md:grid-cols-2 gap-10 items-center">
+          <div>
+            <h1 class="text-4xl md:text-6xl font-semibold tracking-tight leading-tight" data-i18n="hero.title">Магазин нового поколения</h1>
+            <p class="mt-4 text-neutral-600 dark:text-neutral-300 text-lg" data-i18n="hero.subtitle">Быстрый каталог, стильные карточки, тёмная тема, анимации и выдуманные заказы</p>
+            <div class="mt-8 flex gap-3">
+              <a href="/products.html" class="px-5 py-3 rounded-xl bg-violet-600 text-white hover:bg-violet-700" data-i18n="hero.ctaBrowse">Смотреть каталог</a>
+              <a href="#trends" class="px-5 py-3 rounded-xl border border-neutral-200 dark:border-neutral-800 hover:bg-neutral-50 dark:hover:bg-neutral-800" data-i18n="hero.ctaWhatsNew">Что нового</a>
+            </div>
+            <div class="mt-8 max-w-lg p-2 rounded-2xl border border-neutral-200 dark:border-neutral-800 bg-white/50 dark:bg-neutral-900/50 backdrop-blur">
+              <div class="flex items-center gap-2 px-3">
+                <span>🔎</span>
+                <input id="homeSearch" data-i18n-ph="search.home" placeholder="Найти что-нибудь классное" class="w-full px-3 py-3 bg-transparent outline-none" />
+                <a href="/products.html" id="homeSearchGo" class="px-3 py-2 rounded-lg bg-neutral-900 text-white dark:bg-white dark:text-neutral-900">Искать</a>
+              </div>
+            </div>
+          </div>
+          <div class="relative">
+            <img class="rounded-3xl shadow-2xl rotate-1" src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1600&auto=format&fit=crop" alt="hero">
+            <div class="absolute -bottom-6 -left-6 bg-white dark:bg-neutral-900 rounded-2xl border border-neutral-200 dark:border-neutral-800 p-4 shadow-xl">
+              <div class="text-sm">Сейчас покупают</div>
+              <div class="mt-2 flex -space-x-2">
+                <img class="h-8 w-8 rounded-full object-cover" src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?q=80&w=200&auto=format&fit=crop" alt="a">
+                <img class="h-8 w-8 rounded-full object-cover" src="https://images.unsplash.com/photo-1511385348-a52b4a0f2f3e?q=80&w=200&auto=format&fit=crop" alt="b">
+                <img class="h-8 w-8 rounded-full object-cover" src="https://images.unsplash.com/photo-1549388604-817d15aa0110?q=80&w=200&auto=format&fit=crop" alt="c">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="trends" class="max-w-7xl mx-auto px-4 py-16 fade-in">
+        <div class="flex items-end justify-between">
+          <h2 class="text-2xl md:text-3xl font-semibold" data-i18n="section.popular">Популярное сейчас</h2>
+          <a href="/products.html" class="text-violet-600 dark:text-violet-400">Весь каталог →</a>
+        </div>
+        <div id="featuredGrid" class="mt-8 grid sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+      </section>
+
+      <section id="perks" class="bg-neutral-50 dark:bg-neutral-900/40 border-t border-neutral-100 dark:border-neutral-800">
+        <div class="max-w-7xl mx-auto px-4 py-16 grid md:grid-cols-3 gap-6">
+          <div class="p-6 rounded-2xl border border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-900 tilt">
+            <div class="text-3xl">⚡️</div>
+            <div class="mt-2 font-medium" data-i18n="perks.fastTitle">Молниеносный интерфейс</div>
+            <div class="text-neutral-600 dark:text-neutral-400" data-i18n="perks.fastDesc">Микровзаимодействия, 3D-ховер и плавные переходы</div>
+          </div>
+          <div class="p-6 rounded-2xl border border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-900 tilt">
+            <div class="text-3xl">🌓</div>
+            <div class="mt-2 font-medium" data-i18n="perks.darkTitle">Тёмная тема</div>
+            <div class="text-neutral-600 dark:text-neutral-400" data-i18n="perks.darkDesc">Запоминается и переключается одним нажатием</div>
+          </div>
+          <div class="p-6 rounded-2xl border border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-900 tilt">
+            <div class="text-3xl">🎉</div>
+            <div class="mt-2 font-medium" data-i18n="perks.fakeTitle">Фейковые заказы</div>
+            <div class="text-neutral-600 dark:text-neutral-400" data-i18n="perks.fakeDesc">Оформляй и получай красивый статус и конфетти</div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-neutral-100 dark:border-neutral-800">
+      <div class="max-w-7xl mx-auto px-4 py-10 flex flex-col md:flex-row items-center justify-between gap-4">
+        <div class="flex items-center gap-2">
+          <div class="h-7 w-7 rounded-lg bg-gradient-to-br from-fuchsia-500 via-violet-500 to-indigo-500"></div>
+          <span class="font-medium" data-i18n="brand">NeoMarket</span>
+        </div>
+        <div class="text-sm text-neutral-600 dark:text-neutral-400" data-i18n="footer.tag">© 2025 Нравится — бери</div>
+      </div>
+    </footer>
+
+    <script src="/i18n.js"></script>
+    <script src="/data.js"></script>
+    <script src="/app.js"></script>
+  </body>
+  <script>
+    document.addEventListener('DOMContentLoaded',()=>{
+      const input=document.getElementById('homeSearch')
+      const go=document.getElementById('homeSearchGo')
+      if(go) go.addEventListener('click',e=>{
+        e.preventDefault()
+        const q=encodeURIComponent(input.value||'')
+        window.location.href='/products.html?q='+q
+      })
+    })
+  </script>
+</html>
+
+

@@ -1,0 +1,35 @@
+:root{
+  --glass: rgba(255,255,255,.6);
+  --glass-dark: rgba(17,17,17,.6);
+  --accent: #ec4899;
+  --accent-strong: #db2777;
+  --accent-soft: #fce7f3;
+}
+html{font-family:'General Sans',system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial}
+body{background:#ffffff;color:#111}
+.dark body{background:#0a0a0a;color:#e5e5e5}
+.container{max-width: 112rem;margin:0 auto;padding-left:1rem;padding-right:1rem}
+.glass{backdrop-filter:blur(12px)}
+.card{border-radius:16px;border:1px solid rgba(0,0,0,.08);background:#fff}
+.dark .card{border-color:rgba(255,255,255,.12);background:#0f0f10}
+.btn{border-radius:12px;padding:.75rem 1.25rem}
+.btn-primary{background:linear-gradient(135deg,var(--accent),var(--accent-strong));color:#fff}
+.btn-primary:hover{filter:brightness(.95)}
+.btn-ghost{border:1px solid rgba(0,0,0,.1);background:rgba(255,255,255,.7)}
+.btn-ghost:hover{background:rgba(0,0,0,.04)}
+.dark .btn-ghost{border:1px solid rgba(255,255,255,.12);background:rgba(17,17,17,.7)}
+.dark .btn-ghost:hover{background:rgba(255,255,255,.06)}
+
+a{color:#111}
+.dark a{color:#e5e5e5}
+
+.section-muted{background:var(--accent-soft)}
+
+/* Accent overrides for Tailwind violet utility classes to pink */
+.bg-violet-600{background-color:var(--accent)!important}
+.hover\:bg-violet-700:hover{background-color:var(--accent-strong)!important}
+.text-violet-600{color:var(--accent)!important}
+.dark .text-violet-400{color:#f472b6!important}
+.ring-violet-600{--tw-ring-color:var(--accent)!important}
+.hover\:shadow-violet-500\/10:hover{--tw-shadow-color:var(--accent);--tw-shadow:0 10px 15px -3px rgba(236,72,153,.1),0 4px 6px -4px rgba(236,72,153,.1)!important}
+

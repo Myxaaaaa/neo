@@ -1,0 +1,16 @@
+.nav-link{transition:color .2s ease;color:#111}
+.dark .nav-link{color:#e5e5e5}
+.nav-link:hover{color:var(--accent)}
+.tile{transform:translateZ(0);will-change:transform,box-shadow;transition:transform .3s, box-shadow .3s}
+.tile:hover{transform:translateY(-6px) scale(1.01)}
+.badge{display:inline-grid;place-items:center;min-width:20px;height:20px;border-radius:999px;background:var(--accent);color:#fff;font-size:12px;padding:0 4px}
+.pill{border-radius:999px;padding:.5rem .875rem;border:1px solid rgba(0,0,0,.08)}
+.dark .pill{border-color:rgba(255,255,255,.12)}
+
+/* Subtle pink shadow on hover for tiles */
+.tile:hover{box-shadow:0 20px 40px -20px rgba(236,72,153,.28)}
+
+/* Product card explicit theme surfaces */
+.product-card{background:#fff;color:#111}
+.dark .product-card{background:#141017;color:#f1f1f1}
+
