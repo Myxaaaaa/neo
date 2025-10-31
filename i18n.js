@@ -36,8 +36,7 @@ const i18n={
     'about.title':'About','about.body':'NeoMarket is a fictional shop with real interface joy','help.title':'Help','help.body':'Common questions and quick answers'
   }
 }
-//fix bugs
-//fix bugs
+
 function t(key){
   const lang=localStorage.getItem('neo_lang')||'ru'
   return (i18n[lang]&&i18n[lang][key])||i18n['ru'][key]||key
