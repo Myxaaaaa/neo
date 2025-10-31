@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Заказ оформлен — NeoMarket</title>
+    <script>window.tailwind={config:{darkMode:'class'}} </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600,700&display=swap" rel="stylesheet">
+    <link href="/styles.css" rel="stylesheet">
+    <link href="/css/base.css" rel="stylesheet">
+    <link href="/css/components.css" rel="stylesheet">
+    <link href="/css/animations.css" rel="stylesheet">
+  </head>
+  <body class="bg-white text-neutral-900 antialiased transition-colors duration-300" data-page="order">
+    <header class="sticky top-0 z-50 backdrop-blur bg-white/70 dark:bg-neutral-900/70 border-b border-neutral-100 dark:border-neutral-800">
+      <div class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+        <a href="/index.html" class="flex items-center gap-2">
+          <div class="h-9 w-9 rounded-xl bg-gradient-to-br from-fuchsia-500 via-violet-500 to-indigo-500 shadow-lg"></div>
+          <span class="font-semibold tracking-tight text-lg" data-i18n="brand">NeoMarket</span>
+        </a>
+        <div class="flex items-center gap-3">
+          <select id="langSelect" class="h-10 rounded-xl border border-neutral-200 dark:border-neutral-800 bg-transparent px-2">
+            <option value="ru">RU</option>
+            <option value="ky">KY</option>
+            <option value="en">EN</option>
+          </select>
+          <button id="themeToggle" class="h-10 w-10 grid place-items-center rounded-xl border border-neutral-200 dark:border-neutral-800 hover:bg-neutral-50 dark:hover:bg-neutral-800">
+            <span id="themeIcon">🌞</span>
+          </button>
+          <a href="/cart.html" class="relative h-10 w-10 grid place-items-center rounded-xl border border-neutral-200 dark:border-neutral-800 hover:bg-neutral-50 dark:hover:bg-neutral-800">
+            🛒
+            <span id="cartCount" class="absolute -top-2 -right-2 text-xs bg-violet-600 text-white h-5 min-w-[20px] px-1 grid place-items-center rounded-full">0</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="max-w-3xl mx-auto px-4 py-16 text-center">
+      <div class="text-6xl">🎉</div>
+      <h1 class="mt-4 text-3xl font-semibold" data-i18n="order.title">Заказ оформлен</h1>
+      <p class="mt-2 text-neutral-600 dark:text-neutral-400" data-i18n="order.thanks">Спасибо за покупку в NeoMarket</p>
+      <div class="mt-8 p-6 rounded-2xl border border-neutral-200 dark:border-neutral-800 text-left">
+        <div class="flex items-center justify-between">
+          <div>
+            <div class="text-sm text-neutral-600 dark:text-neutral-400" data-i18n="order.number">Номер заказа</div>
+            <div id="orderId" class="font-medium">—</div>
+          </div>
+          <div class="text-right">
+            <div class="text-sm text-neutral-600 dark:text-neutral-400" data-i18n="order.status">Статус</div>
+            <div id="orderStatus" class="font-medium text-emerald-600" data-i18n="order.confirmed">Подтвержден</div>
+          </div>
+        </div>
+        <div class="mt-4" id="orderSummary"></div>
+        <a href="/products.html" class="mt-6 inline-block px-5 py-3 rounded-xl bg-neutral-900 text-white dark:bg-white dark:text-neutral-900" data-i18n="order.back">Вернуться в каталог</a>
+      </div>
+      <canvas id="confetti" class="fixed inset-0 pointer-events-none"></canvas>
+    </main>
+
+    <footer class="border-t border-neutral-100 dark:border-neutral-800">
+      <div class="max-w-7xl mx-auto px-4 py-10 flex flex-col md:flex-row items-center justify-between gap-4">
+        <div class="flex items-center gap-2">
+          <div class="h-7 w-7 rounded-lg bg-gradient-to-br from-fuchsia-500 via-violet-500 to-indigo-500"></div>
+          <span class="font-medium" data-i18n="brand">NeoMarket</span>
+        </div>
+        <div class="text-sm text-neutral-600 dark:text-neutral-400" data-i18n="footer.tag">© 2025 Конфетти летит</div>
+      </div>
+    </footer>
+    <script src="/i18n.js"></script>
+    <script src="/data.js"></script>
+    <script src="/app.js"></script>
+  </body>
+</html>
+
+

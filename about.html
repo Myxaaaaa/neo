@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>О нас — NeoMarket</title>
+    <script>window.tailwind={config:{darkMode:'class'}}</script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600,700&display=swap" rel="stylesheet">
+    <link href="/styles.css" rel="stylesheet">
+    <link href="/css/base.css" rel="stylesheet">
+    <link href="/css/components.css" rel="stylesheet">
+    <link href="/css/animations.css" rel="stylesheet">
+  </head>
+  <body class="bg-white text-neutral-900 antialiased transition-colors duration-300" data-page="about">
+    <header class="sticky top-0 z-50 backdrop-blur bg-white/70 dark:bg-neutral-900/70 border-b border-neutral-100 dark:border-neutral-800">
+      <div class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+        <a href="/index.html" class="flex items-center gap-2">
+          <div class="h-9 w-9 rounded-xl bg-gradient-to-br from-fuchsia-500 via-violet-500 to-indigo-500 shadow-lg"></div>
+          <span class="font-semibold tracking-tight text-lg" data-i18n="brand">NeoMarket</span>
+        </a>
+        <nav class="hidden md:flex items-center gap-6">
+          <a class="hover:text-violet-600 dark:hover:text-violet-400" href="/products.html" data-i18n="nav.catalog">Каталог</a>
+          <a class="hover:text-violet-600 dark:hover:text-violet-400" href="/help.html">Help</a>
+        </nav>
+        <div class="flex items-center gap-3">
+          <select id="langSelect" class="h-10 rounded-xl border border-neutral-200 dark:border-neutral-800 bg-transparent px-2">
+            <option value="ru">RU</option>
+            <option value="ky">KY</option>
+            <option value="en">EN</option>
+          </select>
+          <button id="themeToggle" class="h-10 w-10 grid place-items-center rounded-xl border border-neutral-200 dark:border-neutral-800 hover:bg-neutral-50 dark:hover:bg-neutral-800">
+            <span id="themeIcon">🌞</span>
+          </button>
+          <a href="/cart.html" class="relative h-10 w-10 grid place-items-center rounded-xl border border-neutral-200 dark:border-neutral-800 hover:bg-neutral-50 dark:hover:bg-neutral-800">
+            🛒
+            <span id="cartCount" class="absolute -top-2 -right-2 text-xs bg-violet-600 text-white h-5 min-w-[20px] px-1 grid place-items-center rounded-full">0</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-4 py-16">
+      <div class="orb"></div>
+      <h1 class="text-3xl font-semibold" data-i18n="about.title">О нас</h1>
+      <p class="mt-3 text-neutral-600 dark:text-neutral-400">
+        NeoMarket — концептуальный интернет‑магазин, где скорость встречается со вкусом. Мы экспериментируем с интерфейсами,
+        микровзаимодействиями и визуальными эффектами, чтобы каждое действие ощущалось плавно и приятно. Здесь нет сложных
+        барьеров и перегруженных экранов — только чистый, понятный и вдохновляющий опыт покупок.
+      </p>
+      <p class="mt-3 text-neutral-600 dark:text-neutral-400">
+        Мы уделяем внимание деталям: от тёмной темы и анимаций до удобных фильтров и мгновенных подсказок. Наша цель — сделать
+        покупки лёгкими и радостными, а продукты — заметными. Проект демонстрирует лучшие практики UI/UX, адаптивность и
+        производительность на фронтенде без лишних зависимостей.
+      </p>
+      <p class="mt-3 text-neutral-600 dark:text-neutral-400">
+        Этот сайт — площадка для идей. Мы быстро добавляем новые разделы, расширяем каталог, играем со стилями и создаём
+        интерфейсные фишки, которые радуют глаз. Если нравится — оставайся, тестируй и предлагай свои идеи.
+      </p>
+      <div class="mt-8 grid md:grid-cols-3 gap-6">
+        <div class="p-6 rounded-2xl border border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-900 tilt">🚀 <span class="ml-2">UX</span></div>
+        <div class="p-6 rounded-2xl border border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-900 tilt">🧪 <span class="ml-2">A/B</span></div>
+        <div class="p-6 rounded-2xl border border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-900 tilt">🎨 <span class="ml-2">UI</span></div>
+      </div>
+    </main>
+
+    <footer class="border-t border-neutral-100 dark:border-neutral-800">
+      <div class="max-w-7xl mx-auto px-4 py-10 flex flex-col md:flex-row items-center justify-between gap-4">
+        <div class="flex items-center gap-2">
+          <div class="h-7 w-7 rounded-lg bg-gradient-to-br from-fuchsia-500 via-violet-500 to-indigo-500"></div>
+          <span class="font-medium" data-i18n="brand">NeoMarket</span>
+        </div>
+        <div class="text-sm text-neutral-600 dark:text-neutral-400" data-i18n="footer.tag">© 2025 Нравится — бери</div>
+      </div>
+    </footer>
+
+    <script src="/i18n.js"></script>
+    <script src="/data.js"></script>
+    <script src="/app.js"></script>
+  </body>
+  </html>
+
+

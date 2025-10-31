@@ -1,0 +1,28 @@
+:root{
+  --glass: rgba(255,255,255,.6)
+  --glass-dark: rgba(17,17,17,.6)
+}
+html{font-family:'General Sans',system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial}
+.glass{backdrop-filter:blur(12px)}
+.orb{
+  position:absolute;inset:0;pointer-events:none;z-index:-1;opacity:.35
+  background:radial-gradient(600px 300px at 20% 0%, rgba(139,92,246,.45), transparent 60%),radial-gradient(700px 300px at 80% 0%, rgba(59,130,246,.35), transparent 60%)
+}
+.dark .orb{opacity:.45}
+.blob{
+  position:absolute;border-radius:50%;filter:blur(40px);opacity:.5;mix-blend:multiply
+  animation:float 12s ease-in-out infinite
+}
+.blob.b1{width:300px;height:300px;left:-60px;top:-60px;background:#a78bfa}
+.blob.b2{width:260px;height:260px;right:-40px;top:20px;background:#60a5fa;animation-delay:2s}
+.blob.b3{width:220px;height:220px;left:30%;bottom:-60px;background:#34d399;animation-delay:4s}
+@keyframes float{0%,100%{transform:translateY(0) translateX(0)}50%{transform:translateY(-20px) translateX(10px)}}
+.tilt{transform:translateZ(0);will-change:transform;transition:transform .3s, box-shadow .3s}
+.tilt:hover{transform:translateY(-6px) rotate3d(1,1,0,6deg)}
+.btn-primary{background:#6d28d9;color:#fff}
+.btn-primary:hover{background:#5b21b6}
+.btn-ghost{border:1px solid rgba(0,0,0,.1)}
+.dark .btn-ghost{border:1px solid rgba(255,255,255,.12)}
+.fade-in{animation:fade .4s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+
