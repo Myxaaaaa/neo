@@ -37,6 +37,7 @@ const i18n={
   }
 }
 //fix bugs
+//fix bugs
 function t(key){
   const lang=localStorage.getItem('neo_lang')||'ru'
   return (i18n[lang]&&i18n[lang][key])||i18n['ru'][key]||key
